@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+env/
+*.env
+
+# SQLite database
+*.db
+
+# Migrations folder (optional, but usually ignored if generated)
+migrations/
+
+# IDE files
+.vscode/
+.idea/
